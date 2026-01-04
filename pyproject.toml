@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "factorio-test-harness"
+version = "1.0.0"
+description = "Automated test runner for Factorio mods"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [{name = "nickelbob"}]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+keywords = ["factorio", "testing", "mods", "automation"]
+
+[project.urls]
+Homepage = "https://github.com/nickelbob/factorio-test-harness"
+Repository = "https://github.com/nickelbob/factorio-test-harness"
+
+[project.scripts]
+factorio-test = "factorio_test_harness.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+factorio_test_harness = ["harness/*.lua", "harness/*.json"]

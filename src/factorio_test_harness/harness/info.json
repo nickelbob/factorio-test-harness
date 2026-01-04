@@ -1,0 +1,8 @@
+{
+    "name": "factorio-test-harness",
+    "version": "1.0.0",
+    "title": "Factorio Test Harness",
+    "author": "nickelbob",
+    "factorio_version": "2.0",
+    "description": "Automated test runner for Factorio mods. Provides test() and assert API, auto-runs tests on load, outputs results to stdout."
+}
